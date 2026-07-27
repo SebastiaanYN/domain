@@ -1,0 +1,19 @@
+src/rdata/ipseckey.rs
+  s_420e79258ddb16::t_0b8a6d5702e800 546
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.10",
+  "base_commit_sha": "18cf956d0e9f4e8d47876a901350da0ec00ed055",
+  "prompts": {},
+  "sessions": {
+    "s_420e79258ddb16": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_070daeb6affe3vSgCm79em8rUl",
+        "model": "claude-opus-4-6"
+      },
+      "human_author": "SebastiaanYN <sebastiaan@cloudflare.com>"
+    }
+  }
+}
