@@ -1,0 +1,27 @@
+src/base/message_builder.rs
+  s_420e79258ddb16::t_ac72cc4835fac1 2057
+  s_420e79258ddb16::t_5f52d6d3c2c74b 2979,2984,2988
+  s_420e79258ddb16::t_f59cb011f335ee 2964-2971,2973,2975,2977,2987
+  s_420e79258ddb16::t_5cc103342e19f1 2464
+  s_420e79258ddb16::t_ab7cff45100ae6 2140,2368,2643
+  s_420e79258ddb16::t_45654c915318f1 2607
+  s_420e79258ddb16::t_e7d284a0a6b8cc 2271
+  s_420e79258ddb16::t_765d4931d87109 2972,2974,2976,2978,2980-2983,2985-2986,2989-3002
+  s_420e79258ddb16::t_781e7938557766 1966-1969
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.10",
+  "base_commit_sha": "1193ce4a187d59ac5820e5652ad292a156b8de59",
+  "prompts": {},
+  "sessions": {
+    "s_420e79258ddb16": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_070daeb6affe3vSgCm79em8rUl",
+        "model": "claude-opus-4-6"
+      },
+      "human_author": "SebastiaanYN <sebastiaan@cloudflare.com>"
+    }
+  }
+}
