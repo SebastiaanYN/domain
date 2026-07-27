@@ -1,0 +1,23 @@
+src/rdata/rfc1035/txt.rs
+  s_420e79258ddb16::t_ecc09e08b9422a 189-190
+  s_420e79258ddb16::t_14da3f1373401a 1126-1130
+  s_420e79258ddb16::t_e52638812c217b 1125
+test-data/zonefiles/unknown-zero-length.yaml
+  s_420e79258ddb16::t_9805aed3b6a74b 3,9
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.10",
+  "base_commit_sha": "8bb9586a9bfd5f17eac44fb09b63761bcd1f95f2",
+  "prompts": {},
+  "sessions": {
+    "s_420e79258ddb16": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_070daeb6affe3vSgCm79em8rUl",
+        "model": "claude-opus-4-6"
+      },
+      "human_author": "SebastiaanYN <sebastiaan@cloudflare.com>"
+    }
+  }
+}
