@@ -1,0 +1,28 @@
+src/base/iana/secalg.rs
+  s_68debe373fe818::t_fa2d3c43934cd1 119
+src/base/iana/mod.rs
+  s_68debe373fe818::t_0248601fb0bdc4 593
+  s_68debe373fe818::t_893c6ddfb6d273 583-585
+  s_68debe373fe818::t_d4c340acbecd7e 565-574
+  s_68debe373fe818::t_e9aa94bd9a9aed 564,575-582,586-591,595-605
+src/base/iana/macros.rs
+  s_68debe373fe818::t_fa2d3c43934cd1 191,209,506-525
+src/rdata/dnssec.rs
+  s_68debe373fe818::t_fa2d3c43934cd1 2781
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.10",
+  "base_commit_sha": "0252efc470d9734a5a04ae1a1bb01ddfb20d9092",
+  "prompts": {},
+  "sessions": {
+    "s_68debe373fe818": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_00e6c503dffeLSuigBALznXeef",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": null
+    }
+  }
+}
