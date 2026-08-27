@@ -1,0 +1,20 @@
+src/base/iana/secalg.rs
+  s_c8accce2556ea8::t_2d683a6759ba2e 111-112,114-115
+  s_c8accce2556ea8::t_837f3bce6566c0 113
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.10",
+  "base_commit_sha": "f279e096b1cd4455cd5c3c7bdf70388d448c36a4",
+  "prompts": {},
+  "sessions": {
+    "s_c8accce2556ea8": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_fbdb157b3ffed5hPoN41qxznLh",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "SebastiaanYN <sebastiaan@cloudflare.com>"
+    }
+  }
+}
